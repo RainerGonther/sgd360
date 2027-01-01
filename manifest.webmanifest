@@ -1,13 +1,13 @@
 {
-  "name": "SG Dynamo Dresden · 360° Intelligence",
-  "short_name": "SGD 360°",
-  "description": "360°-Club-Intelligence-Plattform für Präsident, Sportdirektor, Trainer und Spieler der SG Dynamo Dresden.",
+  "name": "ProfiLiga 360° · DFL & 3. Liga Intelligence",
+  "short_name": "ProfiLiga 360°",
+  "description": "360°-Club-Intelligence-Plattform für alle 56 Profiklubs der 1. Bundesliga, 2. Bundesliga und 3. Liga.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#111111",
-  "theme_color": "#FFD200",
+  "background_color": "#101116",
+  "theme_color": "#D20515",
   "lang": "de-DE",
   "icons": [
     {
